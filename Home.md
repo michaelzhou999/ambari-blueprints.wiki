@@ -4,13 +4,15 @@
 
 ### Preparation
 
-- Create a Virtual or Physical Machine
+- A Virtual or Physical Linux Machine
 
-  We will use CentOS 6.6 for the entire tutorial, where you can download `centos66-gui.ova` from P: drive or Google Drive (TBD) and import into VirtualBox. Another option is RHEL 6.6.
+  The Linux machine MUST have `docker` installed, optionally `X11` for convenience if you'd like to work in a GUI environment.
+
+  We will use `CentOS v6.6` for the entire tutorial, though you are free to choose other OS that supports docker.
+  
+  If you choose to download and import `centos66-gui.ova` we already created, everything should be in place.
 
   Note Docker is only supported on CentOS/RHEL starting from version 6.
-
-  Also note that X11 is not required on the machine, though a convenient feature.
 
 ### Install Ambari Shell
 
