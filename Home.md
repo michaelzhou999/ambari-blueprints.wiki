@@ -10,6 +10,8 @@
 
   Note Docker is only supported on CentOS/RHEL starting from version 6.
 
+  Also note that X11 is not required on the machine, though a convenient feature.
+
 ### Install Ambari Shell
 
 ### 
