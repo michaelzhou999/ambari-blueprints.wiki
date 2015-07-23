@@ -6,7 +6,7 @@
 
 - Create a Virtual or Physical Machine
 
-  We will use CentOS 6.6 for the entire tutorial, where you can download centos66-gui.ova from P: drive or Google Drive and import into VirtualBox. Another option is to use RHEL 6.6.
+  We will use CentOS 6.6 for the entire tutorial, where you can download `centos66-gui.ova` from P: drive or Google Drive (TBD) and import into VirtualBox. Another option is RHEL 6.6.
 
   Note Docker is only supported on CentOS/RHEL starting from version 6.
 
