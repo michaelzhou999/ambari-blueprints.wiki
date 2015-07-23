@@ -8,4 +8,4 @@ Create a Virtual or Physical Machine
 
  centos66-gui.ov
 
-1. Welcome to the ambari-blueprints wiki!
+2. Welcome to the ambari-blueprints wiki!
