@@ -2,4 +2,10 @@
 
 ## Dockerized Multi-Node Cluster
 
-Welcome to the ambari-blueprints wiki!
+1. Preparation
+
+Create a Virtual or Physical Machine
+
+ centos66-gui.ov
+
+1. Welcome to the ambari-blueprints wiki!
