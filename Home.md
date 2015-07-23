@@ -2,10 +2,14 @@
 
 ## Dockerized Multi-Node Cluster
 
-- Preparation
+### Preparation
 
-Create a Virtual or Physical Machine
+- Create a Virtual or Physical Machine
 
- centos66-gui.ov
+  We will use CentOS 6.6 for the entire tutorial, where you can download centos66-gui.ova from P: drive or Google Drive and import into VirtualBox. Another option is to use RHEL 6.6.
 
-- Welcome to the ambari-blueprints wiki!
+  Note Docker is only supported on CentOS/RHEL starting from version 6.
+
+### Install Ambari Shell
+
+### 
