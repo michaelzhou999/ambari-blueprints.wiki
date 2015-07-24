@@ -113,6 +113,7 @@ You should see the ambari-shell prompt if successful.
 
 Welcome to Ambari Shell. For command and param completion press TAB, for assistance type 'hint'.
 ambari-shell>
+```
 
 A new docker container was created as well to run as Ambari Server.
 
