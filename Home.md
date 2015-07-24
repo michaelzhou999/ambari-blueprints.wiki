@@ -4,7 +4,7 @@
 
 ### Preparation
 
-First thing first, if you choose to download and import `centos66-gui.ova` we already created, everything should be in place and you can skip the entire preparation step and move onto next (Blueprint).
+First thing first, if you choose to download and import `centos66-gui.ova` we already created, everything should be in place and you can skip the entire preparation step and move onto next (Cluster).
 
 - A Virtual or Physical Linux Machine
 
@@ -54,19 +54,12 @@ First thing first, if you choose to download and import `centos66-gui.ova` we al
 
 - Ambari Image
 
-  Pull the latest 2.1.0 image from docker's central repository.
+  Pull the 1.7.0 image from docker's central repository.
 
   ```
-  docker pull sequenceiq/ambari:2.1.0-consul
+  docker pull sequenceiq/ambari:1.7.0
   ```
 
-  If successful, you should see the image.
-
-  ```
-  [vagrant@centos66 ~]$ docker images
-  REPOSITORY          TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
-  sequenceiq/ambari   2.1.0-consul        e6f918d6f33d        33 hours ago        1.581 GB
-  ```
 - Helper Functions
 
   Now that you have the docker image, you can start running containers. However, SequenceIQ created a couple of shell functions that can save a lot of typing of long docker commands therefore are highly recommended. The following command will download the file and stick it into /etc/profile.d directory.
