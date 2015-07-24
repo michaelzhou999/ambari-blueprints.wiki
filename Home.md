@@ -67,6 +67,13 @@ First thing first, if you choose to download and import `centos66-gui.ova` we al
   REPOSITORY          TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
   sequenceiq/ambari   2.1.0-consul        e6f918d6f33d        33 hours ago        1.581 GB
   ```
+- Helper Functions
+
+  Now that you have the docker image, you can start running containers. However, SequenceIQ created a couple of shell functions that can save a lot of typing of long docker commands therefore are highly recommended. The following command will download the file and stick it into /etc/profile.d directory.
+
+  ```
+  sudo curl -Lo /etc/profile.d/amb.sh j.mp/docker-ambari && . /etc/profile.d/amb.sh
+  ```
 
 ### Blueprint
 
