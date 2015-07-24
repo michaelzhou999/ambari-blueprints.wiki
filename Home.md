@@ -83,16 +83,14 @@ With all the above preparations, we are now ready to create an HDP cluster that 
 amb-start-cluster 3
 ```
 
-The output should look like this:
-
-```
-
-```
-
 You shall see 3 docker containers created which are preconfigured and have Ambari agents running.
 
 ```
-docker ps
+[vagrant@centos66 ~]$ docker ps
+CONTAINER ID        IMAGE                     COMMAND                CREATED             STATUS              PORTS                          NAMES
+4258661946f0        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   14 seconds ago      Up 13 seconds       7373/tcp, 7946/tcp, 8080/tcp   amb2                
+57dab990c614        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   15 seconds ago      Up 14 seconds       8080/tcp, 7373/tcp, 7946/tcp   amb1                
+9137868ee3d2        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   16 seconds ago      Up 14 seconds       7946/tcp, 8080/tcp, 7373/tcp   amb0        
 ```
 
 ### Blueprint
