@@ -134,7 +134,79 @@ cluster build --blueprint multi-node-hdfs-yarn
 cluster autoAssign
 ```
 
-### Deployment
+For verifications, type these in Ambari Shell.
 
 ```
+ambari-shell>blueprint list
+  BLUEPRINT             STACK
+  --------------------  -------
+  multi-node-hdfs-yarn  HDP:2.2
 ```
+
+Here is the sample output.
+
+```
+ambari-shell>cluster build --blueprint multi-node-hdfs-yarn
+  HOSTNAME         STATE
+  ---------------  ---------------
+  amb2.mycorp.kom  amb2.mycorp.kom
+  amb1.mycorp.kom  amb1.mycorp.kom
+  amb0.mycorp.kom  amb0.mycorp.kom
+
+  HOSTGROUP  COMPONENT
+  ---------  -------------------
+  slave_1    YARN_CLIENT
+  slave_1    NODEMANAGER
+  slave_1    HDFS_CLIENT
+  slave_1    SLIDER
+  slave_1    KAFKA_BROKER
+  slave_1    ZOOKEEPER_CLIENT
+  slave_1    GANGLIA_MONITOR
+  slave_1    DATANODE
+  slave_1    MAPREDUCE2_CLIENT
+  master     NAMENODE
+  master     GANGLIA_SERVER
+  master     APP_TIMELINE_SERVER
+  master     HISTORYSERVER
+  master     ZOOKEEPER_SERVER
+  master     RESOURCEMANAGER
+  master     SECONDARY_NAMENODE
+  master     NAGIOS_SERVER
+  master     HDFS_CLIENT
+  master     MAPREDUCE2_CLIENT
+  master     YARN_CLIENT
+  master     GANGLIA_MONITOR
+
+  CLUSTER_BUILD:multi-node-hdfs-yarn>cluster autoAssign
+  HOSTGROUP  HOST
+  ---------  ---------------
+  master     amb0.mycorp.kom
+  slave_1    amb1.mycorp.kom
+  slave_1    amb2.mycorp.kom
+```
+
+### Deployment
+
+Type this command in Ambari Shell to deploy the cluster!
+
+```
+cluster create
+```
+
+At this moment, the progress should show in the top right corner of the terminal. Or you can log into Ambari Server to check installation progress.
+
+There are multiple ways to get the IP address of Ambari server. Here is one (where 9137868ee3d2 is the container ID of amb0):
+
+```
+docker exec -it 9137868ee3d2 bash
+```
+
+Once you are in the container, issue normal Linux command like `ifconfig` to find out.
+
+```
+bash-4.1# ifconfig
+eth0      Link encap:Ethernet  HWaddr 02:42:AC:11:00:02  
+          inet addr:172.17.0.2  Bcast:0.0.0.0  Mask:255.255.0.0
+```
+
+Now you can connect to `http://172.17.0.2:8080` in your browser, using `admin:admin` to log into Ambari.
