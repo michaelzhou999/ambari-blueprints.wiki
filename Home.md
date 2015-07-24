@@ -75,9 +75,27 @@ First thing first, if you choose to download and import `centos66-gui.ova` we al
   sudo curl -Lo /etc/profile.d/amb.sh j.mp/docker-ambari && . /etc/profile.d/amb.sh
   ```
 
-### Blueprint
-
 ### Cluster
+
+With all the above preparations, we are now ready to create an HDP cluster that consists of pure docker containers. Depending upon the blueprints you want to use, change the number in the command accordingly.
+
+```
+amb-start-cluster 3
+```
+
+The output should look like this:
+
+```
+
+```
+
+You shall see 3 docker containers created which are preconfigured and have Ambari agents running.
+
+```
+docker ps
+```
+
+### Blueprint
 
 ### Deployment
 
