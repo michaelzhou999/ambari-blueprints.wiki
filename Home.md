@@ -95,5 +95,45 @@ CONTAINER ID        IMAGE                     COMMAND                CREATED    
 
 ### Blueprint
 
+We will use Blueprint to deploy the 3-node cluster.
+
+Start Ambari Shell
+
+```
+amb-shell
+```
+
+You should see the ambari-shell prompt if successful.
+
+```
+   / \    _ __ ___  | |__    __ _  _ __ (_)/ ___| | |__    ___ | || |
+  / _ \  | '_ ` _ \ | '_ \  / _` || '__|| |\___ \ | '_ \  / _ \| || |
+ / ___ \ | | | | | || |_) || (_| || |   | | ___) || | | ||  __/| || |
+/_/   \_\|_| |_| |_||_.__/  \__,_||_|   |_||____/ |_| |_| \___||_||_|
+
+Welcome to Ambari Shell. For command and param completion press TAB, for assistance type 'hint'.
+ambari-shell>
+
+A new docker container was created as well to run as Ambari Server.
+
+```
+[vagrant@centos66 ~]$ docker ps
+CONTAINER ID        IMAGE                     COMMAND                CREATED             STATUS              PORTS                          NAMES
+bd5f971e0c5b        sequenceiq/ambari:1.7.0   "/bin/sh -c /tmp/amb   24 seconds ago      Up 23 seconds       7373/tcp, 7946/tcp, 8080/tcp   high_bohr           
+4258661946f0        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   8 minutes ago       Up 8 minutes        7373/tcp, 7946/tcp, 8080/tcp   amb2                
+57dab990c614        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   8 minutes ago       Up 8 minutes        7373/tcp, 7946/tcp, 8080/tcp   amb1                
+9137868ee3d2        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   8 minutes ago       Up 8 minutes        7373/tcp, 7946/tcp, 8080/tcp   amb0       
+```
+
+Type the following command to add a blueprint, and automatically map the cluster to the blueprint's hostgroups.
+
+```
+blueprint add --url https://raw.githubusercontent.com/michaelzhou999/ambari-blueprints/master/multi-node-hdfs-yarn.json
+cluster build --blueprint multi-node-hdfs-yarn
+cluster autoAssign
+```
+
 ### Deployment
 
+```
+```
