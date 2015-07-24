@@ -28,8 +28,29 @@ First thing first, if you choose to download and import `centos66-gui.ova` we al
   sudo yum install -y docker-io
   ```
 
+  For successful installation, you should see something like this:
+
+  ```
+  [vagrant@centos66 ~]$ rpm -qa | grep docker
+  docker-io-1.5.0-1.el6.x86_64
+  ```
+
 - User
 
+  To allow non-privileged users, e.g., `vagrant`, to be able to run docker commands, you will want to create a `docker` group if it does not exists, add the user(s) to the group and restart the docker service.
+  
+  ```
+  sudo groupadd docker
+  sudo usermod -aG docker vagrant
+  sudo service docker restart
+  ```
+
+  If successful, you should see the user added into the `docker` group:
+
+  ```
+  [vagrant@centos66 ~]$ id vagrant
+  uid=500(vagrant) gid=500(vagrant) groups=500(vagrant),491(docker)
+  ```
 
 - Ambari Image
 
@@ -37,6 +58,14 @@ First thing first, if you choose to download and import `centos66-gui.ova` we al
 
   ```
   docker pull sequenceiq/ambari:2.1.0-consul
+  ```
+
+  If successful, you should see the image.
+
+  ```
+  [vagrant@centos66 ~]$ docker images
+  REPOSITORY          TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
+  sequenceiq/ambari   2.1.0-consul        e6f918d6f33d        33 hours ago        1.581 GB
   ```
 
 ### Blueprint
