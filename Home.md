@@ -95,9 +95,9 @@ You shall see 3 docker containers created which are preconfigured and have Ambar
 ```
 [vagrant@centos66 ~]$ docker ps 
 CONTAINER ID        IMAGE                     COMMAND                CREATED             STATUS              PORTS                          NAMES
-c1690f283be2        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   47 hours ago        Up 47 hours         7946/tcp, 8080/tcp, 7373/tcp   amb2                
-f5d821353a52        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   47 hours ago        Up 47 hours         7946/tcp, 8080/tcp, 7373/tcp   amb1                
-cf5d4d8cf6b5        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   47 hours ago        Up 47 hours         7373/tcp, 7946/tcp, 8080/tcp   amb0        
+bf32dc30d861        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   6 seconds ago       Up 5 seconds        7373/tcp, 7946/tcp, 8080/tcp   amb2                
+99f5956324b4        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   7 seconds ago       Up 6 seconds        7373/tcp, 7946/tcp, 8080/tcp   amb1                
+bd8c5f0f7099        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   7 seconds ago       Up 6 seconds        8080/tcp, 7373/tcp, 7946/tcp   amb0
 ```
 
 ### Blueprint
@@ -113,6 +113,7 @@ amb-shell
 You should see the ambari-shell prompt if successful.
 
 ```
+    _                _                   _  ____   _            _  _
    / \    _ __ ___  | |__    __ _  _ __ (_)/ ___| | |__    ___ | || |
   / _ \  | '_ ` _ \ | '_ \  / _` || '__|| |\___ \ | '_ \  / _ \| || |
  / ___ \ | | | | | || |_) || (_| || |   | | ___) || | | ||  __/| || |
