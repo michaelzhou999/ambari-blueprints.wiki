@@ -73,7 +73,8 @@
   SequenceIQ created a couple of shell functions that can save a lot of typing of long docker commands therefore they are highly recommended. The following command will download the file and stick it into /etc/profile.d directory.
 
   ```
-  sudo curl -Lo /etc/profile.d/amb.sh j.mp/docker-ambari && . /etc/profile.d/amb.sh
+  sudo curl -Lo /etc/profile.d/amb.sh j.mp/docker-ambari
+  . /etc/profile.d/amb.sh
   ```
 
 ### Cluster
