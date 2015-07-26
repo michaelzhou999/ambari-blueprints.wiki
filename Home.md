@@ -61,7 +61,7 @@
 
   ```
   TBD
-  sudo curl -Lo /etc/profile.d/amb.sh j.mp/docker-ambari && . /etc/profile.d/amb.sh
+  sudo curl -Lo /etc/profile.d/amb.sh j.mp/docker-ambari-170 && . /etc/profile.d/amb.sh
   ```
 
 ### Cluster
