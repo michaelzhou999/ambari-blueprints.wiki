@@ -4,6 +4,8 @@
 
 ### Preparation
 
+First thing first, if you download and import the `centos66-gui.ova` image, you can skip this entire `Preparation` step and move to `Cluster` step.
+
 - A Virtual or Physical Linux Machine
 
   The Linux machine MUST have `docker` installed, and optionally `X11` for convenience if you'd like to work in a GUI environment.
@@ -71,16 +73,14 @@
   sequenceiq/ambari   1.7.0               51502f6938f0        4 months ago        4.761 GB
   ```
 
-- Helper Functions
-
-  SequenceIQ created a couple of shell functions that can save a lot of typing of long docker commands therefore they are highly recommended. The following command will download the file and stick it into /etc/profile.d directory.
-
-  ```
-  sudo curl -Lo /etc/profile.d/amb.sh j.mp/docker-ambari
-  . /etc/profile.d/amb.sh
-  ```
-
 ### Cluster
+
+SequenceIQ created a couple of shell functions that can save a lot of typing of long docker commands therefore they are highly recommended. The following command will download the file and stick it into /etc/profile.d directory.
+
+```
+sudo curl -Lo /etc/profile.d/amb.sh j.mp/docker-ambari
+. /etc/profile.d/amb.sh
+```
 
 With all the above preparations, we are now ready to create an HDP cluster that consists of pure docker containers. Depending upon the blueprints you want to use, change the number in the command accordingly.
 
