@@ -192,10 +192,10 @@ cluster create
 
 At this moment, the progress should show in the top right corner of the terminal. Or you can log into Ambari Server to check installation progress.
 
-There are multiple ways to get the IP address of Ambari server. Here is one (where 9137868ee3d2 is the container ID of amb0):
+There are multiple ways to get the IP address of Ambari server. Here is one (where bd8c5f0f7099 is the container ID of amb0):
 
 ```
-docker exec -it 9137868ee3d2 bash
+docker exec -it bd8c5f0f7099 bash
 ```
 
 Once you are in the container, issue normal Linux command like `ifconfig` to find out.
