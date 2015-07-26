@@ -33,19 +33,6 @@
   docker-io-1.5.0-1.el6.x86_64
   ```
 
-- Ambari Docker Image
-
-  Download Ambari docker image from central repository.
-
-  ```
-  docker pull sequenceiq/ambari:1.7.0
-  ```
-
-  You should see the image downloaded locally.
-
-  ```
-  ```
-
 - User
 
   To allow non-privileged users, e.g., `vagrant`, to be able to run docker commands, you will want to create a `docker` group if it does not exists yet, add the user(s) to the group and restart the docker service.
@@ -66,6 +53,22 @@
   ```
   [vagrant@centos66 ~]$ id vagrant
   uid=500(vagrant) gid=500(vagrant) groups=500(vagrant),491(docker)
+  ```
+
+- Ambari Docker Image
+
+  Download Ambari docker image from central repository.
+
+  ```
+  docker pull sequenceiq/ambari:1.7.0
+  ```
+
+  You should see the image downloaded locally.
+
+  ```
+  [vagrant@centos66 ~]$ docker images
+  REPOSITORY          TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
+  sequenceiq/ambari   1.7.0               51502f6938f0        4 months ago        4.761 GB
   ```
 
 - Helper Functions
@@ -91,10 +94,10 @@ You shall see 3 docker containers created which are preconfigured and have Ambar
 
 ```
 [vagrant@centos66 ~]$ docker ps 
-CONTAINER ID        IMAGE                            COMMAND                CREATED             STATUS              PORTS                          NAMES
-eb6f2b4b9713        sequenceiq/ambari:1.7.0-warmup   "/usr/local/serf/bin   8 seconds ago       Up 8 seconds        7373/tcp, 7946/tcp, 8080/tcp   amb2                
-d9fe018f9fb5        sequenceiq/ambari:1.7.0-warmup   "/usr/local/serf/bin   8 seconds ago       Up 8 seconds        8080/tcp, 7373/tcp, 7946/tcp   amb1                
-dcde0d2f1b55        sequenceiq/ambari:1.7.0-warmup   "/usr/local/serf/bin   9 seconds ago       Up 8 seconds        7373/tcp, 7946/tcp, 8080/tcp   amb0                
+CONTAINER ID        IMAGE                     COMMAND                CREATED             STATUS              PORTS                          NAMES
+c1690f283be2        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   47 hours ago        Up 47 hours         7946/tcp, 8080/tcp, 7373/tcp   amb2                
+f5d821353a52        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   47 hours ago        Up 47 hours         7946/tcp, 8080/tcp, 7373/tcp   amb1                
+cf5d4d8cf6b5        sequenceiq/ambari:1.7.0   "/usr/local/serf/bin   47 hours ago        Up 47 hours         7373/tcp, 7946/tcp, 8080/tcp   amb0        
 ```
 
 ### Blueprint
