@@ -8,7 +8,7 @@
 
   The Linux machine MUST have `docker` installed, and optionally `X11` for convenience if you'd like to work in a GUI environment.
 
-  We will use `CentOS v6.6` for this tutorial, though you are free to choose another OS that supports docker.
+  We will use `CentOS v6.6` for this tutorial, though you are free to choose another Linux distro that supports docker.
   
   Note Docker is only supported on CentOS/RHEL starting from version 6.
 
@@ -31,6 +31,19 @@
   ```
   [vagrant@centos66 ~]$ rpm -qa | grep docker
   docker-io-1.5.0-1.el6.x86_64
+  ```
+
+- Ambari Docker Image
+
+  Download Ambari docker image from central repository.
+
+  ```
+  docker pull sequenceiq/ambari:1.7.0
+  ```
+
+  You should see the image downloaded locally.
+
+  ```
   ```
 
 - User
@@ -57,10 +70,9 @@
 
 - Helper Functions
 
-  SequenceIQ created a couple of shell functions that can save a lot of typing of long docker commands therefore they are highly recommended. You can download it from a forked repo owned by Michael Zhou. The following command will download the file and stick it into /etc/profile.d directory.
+  SequenceIQ created a couple of shell functions that can save a lot of typing of long docker commands therefore they are highly recommended. The following command will download the file and stick it into /etc/profile.d directory.
 
   ```
-  TBD
   sudo curl -Lo /etc/profile.d/amb.sh j.mp/docker-ambari && . /etc/profile.d/amb.sh
   ```
 
