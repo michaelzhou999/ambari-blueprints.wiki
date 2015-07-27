@@ -88,13 +88,13 @@ First thing first, if you download and import the `centos66-base.ova` image from
 
 With all the above preparations, we are now ready to create an HDP cluster that consists of pure docker containers. Depending upon the blueprints you want to use, change the number in the command accordingly.
 
-Note the following command will pull a docker image from central repo if the image is not found in local repository, and this can take a while depending on your network connection. Time to get a cup of coffee once you issue this command.
+Note the following command will pull a docker image from central repo if the image is not found in local repository (not the case if you download the aforementioned OVA image), and this can take a while depending on your network connection. Time to get a cup of coffee once you issue this command.
 
 ```
 amb-start-cluster 3
 ```
 
-You shall see 3 docker containers created which are preconfigured and have Ambari agents running.
+You shall see 3 docker containers created which are pre-configured and have Ambari agents running.
 
 ```
 [vagrant@centos66 ~]$ docker ps 
