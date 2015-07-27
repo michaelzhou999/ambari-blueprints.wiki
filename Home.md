@@ -133,7 +133,69 @@ Complete!
   ```
   docker pull sequenceiq/ambari:1.7.0
   ```
+Following output will be displayed on the screen:
 
+```
+[vagrant@centos66 ~]$ docker pull sequenceiq/ambari:1.7.0
+Pulling repository sequenceiq/ambari
+51502f6938f0: Pulling dependent layers 
+89b52f216c6c: Download complete 
+47fb1b41ad2f: Download complete 
+08f25e6d880b: Download complete 
+5032be9f808a: Download complete 
+189cb885ba89: Download complete 
+b7822357f520: Download complete 
+b1e58a832efd: Download complete 
+5bc3a847e4e4: Download complete 
+b7c2fd737a85: Download complete 
+39150769ad52: Download complete 
+6db61134ec96: Download complete 
+62938965066b: Download complete 
+0ce3353609e8: Download complete 
+9802bdc3707b: Download complete 
+a182e5ec9602: Download complete 
+8e26b20397c7: Download complete 
+409377af96c1: Download complete 
+5ba8f8196bf0: Download complete 
+5fd865b64a67: Download complete 
+69019ae176b4: Download complete 
+1e5a57755b72: Download complete 
+3653c93b507a: Download complete 
+e455a172a1c5: Download complete 
+7c8980fc64bf: Download complete 
+29ce6b5b5517: Download complete 
+26f072559c4c: Download complete 
+238c5be9473e: Download complete 
+6390a6143932: Download complete 
+e2a4065095c4: Download complete 
+a6a647c56104: Download complete 
+4445aa916f90: Download complete 
+79bc12bf4460: Download complete 
+51502f6938f0: Download complete 
+99db190d93d7: Download complete 
+ed6cfebf35ed: Download complete 
+fe99048c15ef: Download complete 
+07ccca201216: Download complete 
+bc9d4248f3d2: Download complete 
+1794837897bf: Download complete 
+2899e11a2eca: Download complete 
+c16213b5c7f3: Download complete 
+e28ba5f27bb2: Download complete 
+a5a68623d274: Download complete 
+c0499a5bd342: Download complete 
+e4bd6042a80b: Download complete 
+88b11da51b91: Download complete 
+3f45d7083183: Download complete 
+ea436046a463: Download complete 
+dc9595f8378b: Download complete 
+9fc1a4387093: Download complete 
+a712c9a6a809: Download complete 
+ff50c1135a61: Download complete 
+16b2c79e2306: Download complete 
+56313e991d3a: Download complete 
+86548a55c017: Download complete 
+Status: Image is up to date for sequenceiq/ambari:1.7.0
+```
   You should see the image downloaded locally.
 
   ```
@@ -201,7 +263,49 @@ blueprint add --url https://raw.githubusercontent.com/michaelzhou999/ambari-blue
 cluster build --blueprint multi-node-hdfs-yarn
 cluster autoAssign
 ```
+Following output will be displayed on the screen:
 
+```
+ambari-shell>blueprint add --url https://raw.githubusercontent.com/michaelzhou999/ambari-blueprints/master/multi-node-hdfs-yarn.json
+Blueprint: 'multi-node-hdfs-yarn' has been added
+ambari-shell>cluster build --blueprint multi-node-hdfs-yarn
+  HOSTNAME         STATE
+  ---------------  ---------------
+  amb2.mycorp.kom  amb2.mycorp.kom
+  amb1.mycorp.kom  amb1.mycorp.kom
+  amb0.mycorp.kom  amb0.mycorp.kom
+
+  HOSTGROUP  COMPONENT
+  ---------  -------------------
+  slave_1    YARN_CLIENT
+  slave_1    NODEMANAGER
+  slave_1    HDFS_CLIENT
+  slave_1    SLIDER
+  slave_1    KAFKA_BROKER
+  slave_1    ZOOKEEPER_CLIENT
+  slave_1    GANGLIA_MONITOR
+  slave_1    DATANODE
+  slave_1    MAPREDUCE2_CLIENT
+  master     NAMENODE
+  master     GANGLIA_SERVER
+  master     APP_TIMELINE_SERVER
+  master     HISTORYSERVER
+  master     ZOOKEEPER_SERVER
+  master     RESOURCEMANAGER
+  master     SECONDARY_NAMENODE
+  master     NAGIOS_SERVER
+  master     HDFS_CLIENT
+  master     MAPREDUCE2_CLIENT
+  master     YARN_CLIENT
+  master     GANGLIA_MONITOR
+
+CLUSTER_BUILD:multi-node-hdfs-yarn>cluster autoAssign
+  HOSTGROUP  HOST
+  ---------  ---------------
+  master     amb0.mycorp.kom
+  slave_1    amb1.mycorp.kom
+  slave_1    amb2.mycorp.kom
+```
 For verifications, type these in Ambari Shell.
 
 ```
