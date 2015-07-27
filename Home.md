@@ -47,7 +47,56 @@ Install docker
   ```
   sudo yum install -y docker-io
   ```
+Following output will be displayed:
 
+```
+[vagrant@centos66 ~]$ sudo yum install -y docker-io
+Loaded plugins: fastestmirror, refresh-packagekit
+Setting up Install Process
+Loading mirror speeds from cached hostfile
+ * base: linux.cc.lehigh.edu
+ * epel: fedora-epel.mirror.iweb.com
+ * extras: repos.dfw.quadranet.com
+ * updates: linux.mirrors.es.net
+Resolving Dependencies
+--> Running transaction check
+---> Package docker-io.x86_64 0:1.5.0-1.el6 will be updated
+---> Package docker-io.x86_64 0:1.6.2-3.el6 will be an update
+--> Finished Dependency Resolution
+
+Dependencies Resolved
+
+================================================================================
+ Package            Arch            Version                 Repository     Size
+================================================================================
+Updating:
+ docker-io          x86_64          1.6.2-3.el6             epel          5.0 M
+
+Transaction Summary
+================================================================================
+Upgrade       1 Package(s)
+
+Total download size: 5.0 M
+Downloading Packages:
+http://fedora-epel.mirror.iweb.com/6/x86_64/docker-io-1.6.2-3.el6.x86_64.rpm: [Errno 14] PYCURL ERROR 22 - "The requested URL returned error: 404 Not Found"
+Trying other mirror.
+http://mirror.pnl.gov/epel/6/x86_64/docker-io-1.6.2-3.el6.x86_64.rpm: [Errno 14] PYCURL ERROR 22 - "The requested URL returned error: 404 Not Found"
+Trying other mirror.
+docker-io-1.6.2-3.el6.x86_64.rpm                         | 5.0 MB     00:02     
+Running rpm_check_debug
+Running Transaction Test
+Transaction Test Succeeded
+Running Transaction
+  Updating   : docker-io-1.6.2-3.el6.x86_64                                 1/2 
+  Cleanup    : docker-io-1.5.0-1.el6.x86_64                                 2/2 
+  Verifying  : docker-io-1.6.2-3.el6.x86_64                                 1/2 
+  Verifying  : docker-io-1.5.0-1.el6.x86_64                                 2/2 
+
+Updated:
+  docker-io.x86_64 0:1.6.2-3.el6                                                
+
+Complete!
+```
   For successful installation, you should see something like this:
 
   ```
