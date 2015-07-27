@@ -193,7 +193,7 @@ ambari-shell>cluster build --blueprint multi-node-hdfs-yarn
 Type this command in Ambari Shell to deploy the cluster!
 
 ```
-cluster create
+cluster create --exitOnFinish true
 ```
 
 At this moment, the progress should show in the top right corner of the terminal. Or you can log into Ambari Server to check installation progress.
