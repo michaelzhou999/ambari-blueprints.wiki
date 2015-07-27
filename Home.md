@@ -78,6 +78,7 @@ First thing first, if you download and import the `centos66-base.ova` image from
 ### Cluster
 
 - Helper Functions
+
   SequenceIQ created a couple of shell functions that can save a lot of typing of long docker commands therefore they are highly recommended. The following command will download the file and stick it into /etc/profile.d directory.
 
   ```
