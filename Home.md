@@ -4,7 +4,7 @@
 
 ### Preparation
 
-First thing first, if you download and import the `centos66-gui.ova` image, you can skip this entire `Preparation` step and move to `Cluster` step.
+First thing first, if you download and import the `centos66-base.ova` image from `P:\_Personal Folders\Michael.Zhou\vagrant-boxes`, you can skip this entire `Preparation` step and move to `Cluster` step.
 
 - A Virtual or Physical Linux Machine
 
