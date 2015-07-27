@@ -56,3 +56,11 @@ WARNING - DO NOT USE THIS YET!!! WORK IN PROGRESS...
   ```
   http://your_ambari_server_hostname:8080/api/v1/hosts
   ```
+
+#### Blueprint and Host Group Mapping
+
+```
+sudo -s
+cd /root
+wget https://raw.githubusercontent.com/michaelzhou999/ambari-blueprints/master/sandbox-hdp-2.3.1.json
+```
