@@ -4,6 +4,8 @@
 
 This describes the steps to deploy a multi-node HDP cluster. Upon successful completion, you should be able to log into Ambari Web (port 8080) of the `amb0` container and see multiple hosts, which are all docker containers.
 
+Note that the examples download `Ambari v1.7.0` docker image which can deploy `HDP v2.2`.
+
 ### Preparation
 
 First thing first, if you download and import the `centos66-base.ova` image from `P:\_Personal Folders\Michael.Zhou\vagrant-boxes`, you can skip this entire `Preparation` step and move to `Cluster` step. The `ova` image already had `docker v1.5.0` installed/configured and ambari docker image 1.7.0 pulled. The default login credentials are `vagrant:vagrant`, and this user has `sudo` privilege as well (`sudo -s`).
