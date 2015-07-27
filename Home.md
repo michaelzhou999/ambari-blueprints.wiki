@@ -25,7 +25,23 @@ First thing first, if you download and import the `centos66-base.ova` image from
   ```
   sudo yum install -y epel-release
   ```
-  Install docker
+  ```
+  [vagrant@centos66 ~]$ sudo yum install -y epel-release
+Loaded plugins: fastestmirror, refresh-packagekit
+Setting up Install Process
+Loading mirror speeds from cached hostfile
+epel/metalink                                            |  13 kB     00:00     
+ * base: linux.cc.lehigh.edu
+ * epel: fedora-epel.mirror.iweb.com
+ * extras: repos.dfw.quadranet.com
+ * updates: linux.mirrors.es.net
+base                                                     | 3.7 kB     00:00     
+extras                                                   | 3.4 kB     00:00     
+updates                                                  | 3.4 kB     00:00     
+Package epel-release-6-8.noarch already installed and latest version
+Nothing to do
+```
+Install docker
 
   ```
   sudo yum install -y docker-io
