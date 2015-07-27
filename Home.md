@@ -25,6 +25,7 @@ First thing first, if you download and import the `centos66-base.ova` image from
   ```
   sudo yum install -y epel-release
   ```
+Following output will be displayed:
   ```
   [vagrant@centos66 ~]$ sudo yum install -y epel-release
 Loaded plugins: fastestmirror, refresh-packagekit
